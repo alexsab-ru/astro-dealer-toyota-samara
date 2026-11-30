@@ -38,17 +38,38 @@
       </images>
     </car>
     <car>
+      <unique_id>JTJCH8JA202022775</unique_id>
+      <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-350-24-at-249-hp-4wd-luxury-kazakhstan-blue-2026/</url>
+      <mark_id>Lexus</mark_id>
+      <folder_id>RX, V</folder_id>
+      <year>2026</year>
+      <vin>JTJCH8JA202022775</vin>
+      <price>13970000</price>
+      <sale_price>13970000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>0</max_benefit>
+      <color>синий</color>
+      <availability>На заказ</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Lexus RX, V, Luxury (Kazakhstan), 350 2.4 AT (249 л.с.) 4WD, 2026 г., синий</description>
+      <images>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/0/full.webp?v=c8ec16fa665d</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/1/full.webp?v=472f7548236b</image>
+      </images>
+    </car>
+    <car>
       <unique_id>JTJCHBJA102023197</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-350-24-at-249-hp-4wd-luxury-kazakhstan-eminent-white-pearl-2025/</url>
       <mark_id>Lexus</mark_id>
       <folder_id>RX, V</folder_id>
       <year>2025</year>
       <vin>JTJCHBJA102023197</vin>
-      <price>12690000</price>
-      <sale_price>12690000</sale_price>
+      <price>12670000</price>
+      <sale_price>12470000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -97,11 +118,11 @@
       <folder_id>RX, V</folder_id>
       <year>2025</year>
       <vin>JTJCHBJA302022536</vin>
-      <price>12690000</price>
-      <sale_price>12690000</sale_price>
+      <price>12670000</price>
+      <sale_price>12470000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -209,8 +230,8 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA2T2023227</vin>
-      <price>8199000</price>
-      <sale_price>7799000</sale_price>
+      <price>8149000</price>
+      <sale_price>7749000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -252,11 +273,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA4T2024380</vin>
-      <price>7949000</price>
-      <sale_price>7849000</sale_price>
+      <price>7940000</price>
+      <sale_price>7740000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>100000</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -304,11 +325,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA5T2026400</vin>
-      <price>7949000</price>
-      <sale_price>7849000</sale_price>
+      <price>7940000</price>
+      <sale_price>7740000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>100000</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -358,11 +379,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJAXT2031768</vin>
-      <price>7949000</price>
-      <sale_price>7849000</sale_price>
+      <price>7940000</price>
+      <sale_price>7740000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>100000</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -384,6 +405,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/13/full.webp?v=f07bb8c652cf</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/14/full.webp?v=53c19b7036d0</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/15/full.webp?v=3d0ddbad7707</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/16/full.webp?v=4415ce45707c</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/17/full.webp?v=686d66b0ba9f</image>
       </images>
     </car>
     <car>
@@ -393,11 +416,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJAXT2032936</vin>
-      <price>7949000</price>
-      <sale_price>7849000</sale_price>
+      <price>7940000</price>
+      <sale_price>7740000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>100000</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -478,6 +501,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJPA7CX4T4006911/17/full.webp?v=42328d9cddeb</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJPA7CX4T4006911/18/full.webp?v=7a9567e86ed3</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJPA7CX4T4006911/19/full.webp?v=d841483662f0</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJPA7CX4T4006911/20/full.webp?v=f4e7f87a7d97</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJPA7CX4T4006911/21/full.webp?v=aa66927b665e</image>
       </images>
     </car>
     <car>
@@ -536,56 +561,14 @@
       </images>
     </car>
     <car>
-      <unique_id>JTMAA7BJ8T4154386</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-land-cruiser-300-series-34d-at-309-hp-4wd-zx-5-seat-black-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Land Cruiser, 300 Series</folder_id>
-      <year>2026</year>
-      <vin>JTMAA7BJ8T4154386</vin>
-      <price>16399000</price>
-      <sale_price>15999000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota Land Cruiser, 300 Series, ZX (5 мест), 3.4d AT (309 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/0/full.webp?v=75c1c7dfcd0a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/1/full.webp?v=db708a25e1d7</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/2/full.webp?v=c7919bc35f62</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/3/full.webp?v=af81ebc0e302</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/4/full.webp?v=34ec87370469</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/5/full.webp?v=4661a200efad</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/6/full.webp?v=63d00e49eada</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/7/full.webp?v=1d12735fd208</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/8/full.webp?v=c1f9cce7d984</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/9/full.webp?v=2e32d6019964</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/10/full.webp?v=29be6b4eae18</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/11/full.webp?v=5c40af103b10</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/12/full.webp?v=675be5de82cc</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/13/full.webp?v=7402180f90e6</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/14/full.webp?v=274b76187af1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/15/full.webp?v=07d01d930a16</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/16/full.webp?v=2392d4719425</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/17/full.webp?v=ee4309018d6b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/18/full.webp?v=35a67c9c31c9</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/19/full.webp?v=bfb573720578</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/20/full.webp?v=0da8ca4bb155</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/21/full.webp?v=9b643aa0797b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTMAA7BJ8T4154386/22/full.webp?v=fdabbab340f5</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LFMJBFBF0T3016508</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
       <mark_id>Toyota</mark_id>
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF0T3016508</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
+      <price>4699000</price>
+      <sale_price>4299000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -626,8 +609,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF1T3016193</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
+      <price>4699000</price>
+      <sale_price>4299000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -670,8 +653,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF1T3016243</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
+      <price>4699000</price>
+      <sale_price>4299000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -714,8 +697,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF4T3016138</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
+      <price>4699000</price>
+      <sale_price>4299000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -758,8 +741,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF4T3016186</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
+      <price>4699000</price>
+      <sale_price>4299000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -802,8 +785,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF6T3016707</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
+      <price>4699000</price>
+      <sale_price>4299000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -844,8 +827,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF7T3016683</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
+      <price>4699000</price>
+      <sale_price>4299000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -995,6 +978,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A3TG064562/13/full.webp?v=4a19d31692ae</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A3TG064562/14/full.webp?v=76e782feb621</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A3TG064562/15/full.webp?v=e10f0908ff8c</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A3TG064562/16/full.webp?v=cceae0361b6a</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A3TG064562/17/full.webp?v=33c1e4217bf2</image>
       </images>
     </car>
     <car>
@@ -1070,6 +1055,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/13/full.webp?v=4a19d31692ae</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/14/full.webp?v=76e782feb621</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/15/full.webp?v=e10f0908ff8c</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/16/full.webp?v=cceae0361b6a</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/17/full.webp?v=33c1e4217bf2</image>
       </images>
     </car>
   </cars>

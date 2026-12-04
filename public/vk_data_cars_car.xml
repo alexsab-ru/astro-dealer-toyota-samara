@@ -8,8 +8,8 @@
       <folder_id>Land Cruiser Prado, 250 Series</folder_id>
       <year>2026</year>
       <vin>JTEARCAJ3TK056439</vin>
-      <price>12299000</price>
-      <sale_price>11899000</sale_price>
+      <price>11999000</price>
+      <sale_price>11599000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -64,6 +64,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/7/full.webp?v=62e55256ca8d</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/8/full.webp?v=9b1c766be45f</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/9/full.webp?v=83f41277ceca</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/10/full.webp?v=8c643e2d67a0</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/11/full.webp?v=1c811f17d25d</image>
       </images>
     </car>
     <car>
@@ -238,8 +240,8 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA2T2023227</vin>
-      <price>8149000</price>
-      <sale_price>7749000</sale_price>
+      <price>8100000</price>
+      <sale_price>7700000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -423,6 +425,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/23/full.webp?v=c79bf70a2c8c</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/24/full.webp?v=4b3985667bc4</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/25/full.webp?v=0f342aa99afd</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/26/full.webp?v=e2d51c8b4253</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/27/full.webp?v=200e28e6adb3</image>
       </images>
     </car>
     <car>
@@ -630,8 +634,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF4T3016138</vin>
-      <price>4699000</price>
-      <sale_price>4299000</sale_price>
+      <price>4599000</price>
+      <sale_price>4199000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -674,8 +678,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF4T3016186</vin>
-      <price>4699000</price>
-      <sale_price>4299000</sale_price>
+      <price>4599000</price>
+      <sale_price>4199000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -718,8 +722,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF6T3016707</vin>
-      <price>4699000</price>
-      <sale_price>4299000</sale_price>
+      <price>4599000</price>
+      <sale_price>4199000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -760,8 +764,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF7T3016683</vin>
-      <price>4699000</price>
-      <sale_price>4299000</sale_price>
+      <price>4599000</price>
+      <sale_price>4199000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -802,8 +806,8 @@
       <folder_id>Camry, IX (XV80) China Market</folder_id>
       <year>2026</year>
       <vin>LVGBECEK3TG681950</vin>
-      <price>4899000</price>
-      <sale_price>4499000</sale_price>
+      <price>4799000</price>
+      <sale_price>4399000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>
@@ -818,6 +822,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/3/full.webp?v=528ffa3e46d4</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/4/full.webp?v=05f8a2225d7c</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/5/full.webp?v=7b4333b946d6</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/6/full.webp?v=ea9efd50354e</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/7/full.webp?v=c1362ba623e6</image>
       </images>
     </car>
     <car>
@@ -827,8 +833,8 @@
       <folder_id>Camry, IX (XV80) China Market</folder_id>
       <year>2026</year>
       <vin>LVGBECEK3TG682208</vin>
-      <price>4999000</price>
-      <sale_price>4599000</sale_price>
+      <price>4899000</price>
+      <sale_price>4499000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>

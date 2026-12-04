@@ -66,6 +66,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/9/full.webp?v=83f41277ceca</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/10/full.webp?v=8c643e2d67a0</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/11/full.webp?v=1c811f17d25d</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/12/full.webp?v=8f3aca1e3d2d</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/13/full.webp?v=97d4182865d1</image>
       </images>
     </car>
     <car>
@@ -427,6 +429,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/25/full.webp?v=0f342aa99afd</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/26/full.webp?v=e2d51c8b4253</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/27/full.webp?v=200e28e6adb3</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/28/full.webp?v=b6c16b7004c4</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/29/full.webp?v=f28bade2b33b</image>
       </images>
     </car>
     <car>
@@ -797,33 +801,6 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/20/full.webp?v=7944625bc566</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/21/full.webp?v=80aa13b7a95b</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/22/full.webp?v=e0a9183c0904</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LVGBECEK3TG681950</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-camry-ix-xv80-china-market-20hyb-cvt-197-hp-premium-ice-cap-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Camry, IX (XV80) China Market</folder_id>
-      <year>2026</year>
-      <vin>LVGBECEK3TG681950</vin>
-      <price>4799000</price>
-      <sale_price>4399000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Седан</body_type>
-      <description>Автомобиль Toyota Camry, IX (XV80) China Market, Premium, 2.0hyb CVT (197 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/0/full.webp?v=e234acf10b4e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/1/full.webp?v=ab5ec42f35f1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/2/full.webp?v=899926b9d70d</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/3/full.webp?v=528ffa3e46d4</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/4/full.webp?v=05f8a2225d7c</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/5/full.webp?v=7b4333b946d6</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/6/full.webp?v=ea9efd50354e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG681950/7/full.webp?v=c1362ba623e6</image>
       </images>
     </car>
     <car>

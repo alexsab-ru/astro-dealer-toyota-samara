@@ -70,59 +70,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/13/full.webp?v=97d4182865d1</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/14/full.webp?v=171ef1497659</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/15/full.webp?v=c3a4105bef1f</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>JTJCHBJA102023197</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-350-24-at-249-hp-4wd-luxury-kazakhstan-eminent-white-pearl-2025/</url>
-      <mark_id>Lexus</mark_id>
-      <folder_id>RX, V</folder_id>
-      <year>2025</year>
-      <vin>JTJCHBJA102023197</vin>
-      <price>12670000</price>
-      <sale_price>12470000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Lexus RX, V, Luxury (Kazakhstan), 350 2.4 AT (249 л.с.) 4WD, 2025 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/0/full.webp?v=7afc04040476</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/1/full.webp?v=be4bb96ffa6d</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/2/full.webp?v=b6ab0a9e3e01</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/3/full.webp?v=5f31477b3adb</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/4/full.webp?v=0a37a1776aaf</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/5/full.webp?v=2876edad8d24</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/6/full.webp?v=a24c6cb28dfb</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/7/full.webp?v=9af90e1fe34f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/8/full.webp?v=db7353d0b94b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/9/full.webp?v=5ba552534d63</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/10/full.webp?v=40e5a9866547</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/11/full.webp?v=cfd6d6164be8</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/12/full.webp?v=c9182051fb9f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/13/full.webp?v=873a794ccfa4</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/14/full.webp?v=eb9e7eae4eac</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/15/full.webp?v=883b7003bf69</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/16/full.webp?v=7508ef1df785</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/17/full.webp?v=cdaf2aaebf5e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/18/full.webp?v=d3f6251a6287</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/19/full.webp?v=8c20a72365a0</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/20/full.webp?v=ad61818cf609</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/21/full.webp?v=ecc2da1d4199</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/22/full.webp?v=3eb5d383d801</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/23/full.webp?v=fe4174319bf7</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/24/full.webp?v=095c4c704656</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/25/full.webp?v=7e77505c0d2f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/26/full.webp?v=687701d047c8</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/27/full.webp?v=eaf77cd32883</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/28/full.webp?v=063a46b0e32f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/29/full.webp?v=32a39409ddbf</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/30/full.webp?v=338c849a7fe8</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/31/full.webp?v=d1a247c30efe</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/32/full.webp?v=edda95055316</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCHBJA102023197/33/full.webp?v=e2f99fc4815d</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/16/full.webp?v=6c390c9f5c71</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA202022775/17/full.webp?v=4679e24a38f1</image>
       </images>
     </car>
     <car>
@@ -928,45 +877,6 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A6TG057539/18/full.webp?v=61cfe0ae326d</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A6TG057539/19/full.webp?v=2bd2cb963dcf</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A6TG057539/20/full.webp?v=0fe87a99b3b2</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LVGEU76A8TG064573</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-wind-chill-pearl-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Highlander, IV (XU70)</folder_id>
-      <year>2026</year>
-      <vin>LVGEU76A8TG064573</vin>
-      <price>5899000</price>
-      <sale_price>5499000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/0/full.webp?v=3505905c37de</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/1/full.webp?v=83837509b59e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/2/full.webp?v=98c883709ab4</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/3/full.webp?v=2282c10e8d75</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/4/full.webp?v=dfaf153eff22</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/5/full.webp?v=192ccb2b59b1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/6/full.webp?v=30c3f5f52286</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/7/full.webp?v=aa4da37bdee6</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/8/full.webp?v=82eac0737606</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/9/full.webp?v=8256020a33a7</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/10/full.webp?v=06c123969d76</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/11/full.webp?v=2e1a148615ef</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/12/full.webp?v=9ac9d7e2eb28</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/13/full.webp?v=4a19d31692ae</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/14/full.webp?v=76e782feb621</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/15/full.webp?v=e10f0908ff8c</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/16/full.webp?v=cceae0361b6a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/17/full.webp?v=33c1e4217bf2</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/18/full.webp?v=e5b35225660a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A8TG064573/19/full.webp?v=31f67e9df26c</image>
       </images>
     </car>
   </cars>

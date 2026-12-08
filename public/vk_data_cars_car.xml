@@ -829,26 +829,5 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A6TG057539/20/full.webp?v=0fe87a99b3b2</image>
       </images>
     </car>
-    <car>
-      <unique_id>LVGEU76A7TG061356</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-wind-chill-pearl-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Highlander, IV (XU70)</folder_id>
-      <year>2026</year>
-      <vin>LVGEU76A7TG061356</vin>
-      <price>5899000</price>
-      <sale_price>5499000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A7TG061356/0/full.webp?v=3505905c37de</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A7TG061356/1/full.webp?v=83837509b59e</image>
-      </images>
-    </car>
   </cars>
 </data>

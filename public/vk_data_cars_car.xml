@@ -447,6 +447,27 @@
       </images>
     </car>
     <car>
+      <unique_id>JTM543AVX0D013739</unique_id>
+      <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
+      <mark_id>Toyota</mark_id>
+      <folder_id>RAV4, VI (XA60)</folder_id>
+      <year>2026</year>
+      <vin>JTM543AVX0D013739</vin>
+      <price>6299000</price>
+      <sale_price>5899000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>400000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/0/full.webp?v=6610dd5ca309</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/1/full.webp?v=92b090cdf396</image>
+      </images>
+    </car>
+    <car>
       <unique_id>LFMJBFBF1T3016193</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -623,48 +644,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LFMJBFBF6T3016707</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>LFMJBFBF6T3016707</vin>
-      <price>4599000</price>
-      <sale_price>4199000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/0/full.webp?v=eb6d09d145dd</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/1/full.webp?v=4fbcd8430f9e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/2/full.webp?v=bf6694e1d953</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/3/full.webp?v=df40548c6b3a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/4/full.webp?v=ca5ff27aeb60</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/5/full.webp?v=0d92c0d37b2a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/6/full.webp?v=ed01ceea6c3f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/7/full.webp?v=6534a206caf1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/8/full.webp?v=17269813fe9b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/9/full.webp?v=1a1d06d61e51</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/10/full.webp?v=2a8f1741396a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/11/full.webp?v=92e1674b764a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/12/full.webp?v=55381b2a61b8</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/13/full.webp?v=ef733346744c</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/14/full.webp?v=387edd105b9f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/15/full.webp?v=ff32a249102a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/16/full.webp?v=03141bdb1027</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/17/full.webp?v=13276eb1c380</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/18/full.webp?v=8b41b4ff2602</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/19/full.webp?v=5935b1b078ee</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/20/full.webp?v=7944625bc566</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/21/full.webp?v=80aa13b7a95b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/22/full.webp?v=e0a9183c0904</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LFMJBFBF7T3016683</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -704,49 +683,6 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/20/full.webp?v=7944625bc566</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/21/full.webp?v=80aa13b7a95b</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/22/full.webp?v=e0a9183c0904</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LVGBECEK3TG682208</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-camry-ix-xv80-china-market-20hyb-cvt-197-hp-premium-underground-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Camry, IX (XV80) China Market</folder_id>
-      <year>2026</year>
-      <vin>LVGBECEK3TG682208</vin>
-      <price>4899000</price>
-      <sale_price>4499000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Седан</body_type>
-      <description>Автомобиль Toyota Camry, IX (XV80) China Market, Premium, 2.0hyb CVT (197 л.с.), 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/0/full.webp?v=c84de9182c50</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/1/full.webp?v=24eca2918413</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/2/full.webp?v=c32be28ade5e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/3/full.webp?v=e46437c19e71</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/4/full.webp?v=11536eb869c3</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/5/full.webp?v=d9ddbc2925c1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/6/full.webp?v=3b8063490591</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/7/full.webp?v=f5836b866cbf</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/8/full.webp?v=6b76eb22c618</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/9/full.webp?v=187726472e08</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/10/full.webp?v=1c265b11b25c</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/11/full.webp?v=07f4c76cd73a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/12/full.webp?v=877fe5cdf683</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/13/full.webp?v=f273fcfe1624</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/14/full.webp?v=2426dee72ad1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/15/full.webp?v=3d574ba5d097</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/16/full.webp?v=5f8df37bdbca</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/17/full.webp?v=3ec85b1145df</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/18/full.webp?v=32819e71f091</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/19/full.webp?v=3f46ec835b92</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/20/full.webp?v=a21c3c0b0bbb</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/21/full.webp?v=7d64f7be560b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/22/full.webp?v=28804d3b7400</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/23/full.webp?v=0d8a96915033</image>
       </images>
     </car>
     <car>

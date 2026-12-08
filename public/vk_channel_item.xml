@@ -218,6 +218,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>JTM543AVX0D013739</id>
+    <link>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</link>
+    <brand>Toyota</brand>
+    <model>RAV4, VI (XA60)</model>
+    <year>2026</year>
+    <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
+    <image_link>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/0/full.webp?v=6610dd5ca309</image_link>
+    <price>6299000 RUB</price>
+    <sale_price>5899000 RUB</sale_price>
+    <min_price>5899000 RUB</min_price>
+    <max_price>6299000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>JTM543AVX0D013739</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LFMJBFBF1T3016193</id>
     <link>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</link>
     <brand>Toyota</brand>
@@ -314,30 +338,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LFMJBFBF6T3016707</id>
-    <link>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</link>
-    <brand>Toyota</brand>
-    <model>RAV4, VI (XA60)</model>
-    <year>2026</year>
-    <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF6T3016707/0/full.webp?v=eb6d09d145dd</image_link>
-    <price>4599000 RUB</price>
-    <sale_price>4199000 RUB</sale_price>
-    <min_price>4199000 RUB</min_price>
-    <max_price>4599000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LFMJBFBF6T3016707</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LFMJBFBF7T3016683</id>
     <link>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</link>
     <brand>Toyota</brand>
@@ -358,30 +358,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LFMJBFBF7T3016683</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LVGBECEK3TG682208</id>
-    <link>https://toyota-samara.alexsab.ru/cars/toyota-camry-ix-xv80-china-market-20hyb-cvt-197-hp-premium-underground-2026/</link>
-    <brand>Toyota</brand>
-    <model>Camry, IX (XV80) China Market</model>
-    <year>2026</year>
-    <title>Toyota Camry, IX (XV80) China Market Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGBECEK3TG682208/0/full.webp?v=c84de9182c50</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4499000 RUB</sale_price>
-    <min_price>4499000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Toyota Camry, IX (XV80) China Market, Premium, 2.0hyb CVT (197 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>LVGBECEK3TG682208</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>

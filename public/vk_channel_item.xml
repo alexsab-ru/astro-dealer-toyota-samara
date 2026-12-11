@@ -2,30 +2,6 @@
 <channel>
   <title>Автомобили</title>
   <item>
-    <id>JTEARCAJ3TK056439</id>
-    <link>https://toyota-samara.alexsab.ru/cars/toyota-land-cruiser-prado-250-series-28d-at-204-hp-4wd-vx-l-black-2026/</link>
-    <brand>Toyota</brand>
-    <model>Land Cruiser Prado, 250 Series</model>
-    <year>2026</year>
-    <title>Toyota Land Cruiser Prado, 250 Series VX-L 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTEARCAJ3TK056439/0/full.webp?v=19755e3ec644</image_link>
-    <price>11999000 RUB</price>
-    <sale_price>11599000 RUB</sale_price>
-    <min_price>11599000 RUB</min_price>
-    <max_price>11999000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Toyota Land Cruiser Prado, 250 Series, VX-L, 2.8d AT (204 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>JTEARCAJ3TK056439</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>JTJCH8JA202022775</id>
     <link>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-350-24-at-249-hp-4wd-luxury-kazakhstan-blue-2026/</link>
     <brand>Lexus</brand>
@@ -105,10 +81,10 @@
     <year>2026</year>
     <title>Lexus RX, V Enjoy 2026</title>
     <image_link>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA2T2023227/0/full.webp?v=b1a9b807d892</image_link>
-    <price>8100000 RUB</price>
-    <sale_price>7700000 RUB</sale_price>
-    <min_price>7700000 RUB</min_price>
-    <max_price>8100000 RUB</max_price>
+    <price>7999000 RUB</price>
+    <sale_price>7599000 RUB</sale_price>
+    <min_price>7599000 RUB</min_price>
+    <max_price>7999000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Lexus RX, V, Enjoy, 300 2.0 AT (248 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Черный</exterior_color>
@@ -382,30 +358,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LVGEU76A3TG057546</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LVGEU76A6TG057539</id>
-    <link>https://toyota-samara.alexsab.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-midnight-black-metallic-2026/</link>
-    <brand>Toyota</brand>
-    <model>Highlander, IV (XU70)</model>
-    <year>2026</year>
-    <title>Toyota Highlander, IV (XU70) Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A6TG057539/0/full.webp?v=f3c6a772e356</image_link>
-    <price>5899000 RUB</price>
-    <sale_price>5499000 RUB</sale_price>
-    <min_price>5499000 RUB</min_price>
-    <max_price>5899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LVGEU76A6TG057539</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>

@@ -8,19 +8,13 @@
   {
     "brand": "Lexus",
     "model": "RX 350",
-    "price": 7700000,
+    "price": 7599000,
     "benefit": 400000
   },
   {
     "brand": "Toyota",
     "model": "Highlander",
     "price": 5499000,
-    "benefit": 400000
-  },
-  {
-    "brand": "Toyota",
-    "model": "Land Cruiser Prado",
-    "price": 11599000,
     "benefit": 400000
   },
   {

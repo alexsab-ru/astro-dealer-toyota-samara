@@ -399,10 +399,10 @@
       <year>2026</year>
       <vin>JTJPA7CX7T4006904</vin>
       <price>18690000</price>
-      <sale_price>18490000</sale_price>
+      <sale_price>18690000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -467,6 +467,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/1/full.webp?v=2a89571fe7d8</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/2/full.webp?v=978efe49ad82</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/3/full.webp?v=6e68e2f18043</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/4/full.webp?v=3d9ed1b131b6</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/5/full.webp?v=e036e6c68696</image>
       </images>
     </car>
     <car>

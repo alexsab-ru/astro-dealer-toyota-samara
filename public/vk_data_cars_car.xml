@@ -100,62 +100,6 @@
       </images>
     </car>
     <car>
-      <unique_id>JTJCMBHA7T2023890</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-500h-24hyb-at-371-hp-4wd-f-sport-performance-plus-eminent-white-pearl-2026/</url>
-      <mark_id>Lexus</mark_id>
-      <folder_id>RX, V</folder_id>
-      <year>2026</year>
-      <vin>JTJCMBHA7T2023890</vin>
-      <price>14190000</price>
-      <sale_price>14190000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Lexus RX, V, F Sport Performance+, 500h 2.4hyb AT (371 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/0/full.webp?v=86705d7f2823</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/1/full.webp?v=267b61f52c4f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/2/full.webp?v=86ad8a5158fd</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/3/full.webp?v=0c5c62c4f531</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/4/full.webp?v=34e938354243</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/5/full.webp?v=024d74a716f5</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/6/full.webp?v=b7698db7c753</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/7/full.webp?v=e2155a959ae8</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/8/full.webp?v=5adbc04f825f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/9/full.webp?v=5439aabaf203</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/10/full.webp?v=401e331702cf</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/11/full.webp?v=c3bd295c89ad</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/12/full.webp?v=461fceb7605d</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/13/full.webp?v=16d13e01c8fa</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/14/full.webp?v=2a6026c6d34d</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/15/full.webp?v=e029706e83f2</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/16/full.webp?v=84257b79643e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/17/full.webp?v=593c92a40880</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/18/full.webp?v=e756efe4e459</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/19/full.webp?v=f10052c8484f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/20/full.webp?v=7349677892cb</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/21/full.webp?v=2813e7ad09b7</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/22/full.webp?v=24d45fbb7850</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/23/full.webp?v=e903a51a665b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/24/full.webp?v=b366d241758e</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/25/full.webp?v=04e55babedc4</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/26/full.webp?v=8f28573096cc</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/27/full.webp?v=5ec7eeb67bf1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/28/full.webp?v=92861919556d</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/29/full.webp?v=6475e77716ed</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/30/full.webp?v=513765d8018b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/31/full.webp?v=faeddad441fa</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/32/full.webp?v=0c30c79bd4a7</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/33/full.webp?v=12d9bbcb4233</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/34/full.webp?v=dc80a35ee82f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/35/full.webp?v=b0126b442bcd</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCMBHA7T2023890/36/full.webp?v=4ffd87a9812e</image>
-      </images>
-    </car>
-    <car>
       <unique_id>JTJCPMJA2T2023227</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-300-20-at-248-hp-4wd-enjoy-caviar-2026/</url>
       <mark_id>Lexus</mark_id>
@@ -435,6 +379,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/5/full.webp?v=e036e6c68696</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/6/full.webp?v=cb2bb6ec0809</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/7/full.webp?v=ffc25c56666b</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/8/full.webp?v=183174b537b9</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D013739/9/full.webp?v=629a7a589ca3</image>
       </images>
     </car>
     <car>

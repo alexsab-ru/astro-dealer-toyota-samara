@@ -305,6 +305,27 @@
       </images>
     </car>
     <car>
+      <unique_id>JTJCPMJA8T2033566</unique_id>
+      <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-300-20-at-248-hp-4wd-enjoy-eminent-white-pearl-2026/</url>
+      <mark_id>Lexus</mark_id>
+      <folder_id>RX, V</folder_id>
+      <year>2026</year>
+      <vin>JTJCPMJA8T2033566</vin>
+      <price>7840000</price>
+      <sale_price>7690000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>150000</max_benefit>
+      <color>белый</color>
+      <availability>На заказ</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Lexus RX, V, Enjoy, 300 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/0/full.webp?v=68d357407c1d</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/1/full.webp?v=3b14e8b933ad</image>
+      </images>
+    </car>
+    <car>
       <unique_id>JTJCPMJAXT2031768</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-300-20-at-248-hp-4wd-enjoy-caviar-2026/</url>
       <mark_id>Lexus</mark_id>
@@ -353,6 +374,27 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/29/full.webp?v=f28bade2b33b</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/30/full.webp?v=60f1a35fe82d</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2031768/31/full.webp?v=e059e996eb36</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>JTJCPMJAXT2033195</unique_id>
+      <url>https://toyota-samara.alexsab.ru/cars/lexus-rx-v-300-20-at-248-hp-4wd-enjoy-eminent-white-pearl-2026/</url>
+      <mark_id>Lexus</mark_id>
+      <folder_id>RX, V</folder_id>
+      <year>2026</year>
+      <vin>JTJCPMJAXT2033195</vin>
+      <price>7840000</price>
+      <sale_price>7690000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>150000</max_benefit>
+      <color>белый</color>
+      <availability>На заказ</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Lexus RX, V, Enjoy, 300 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/0/full.webp?v=12dd88d6fd47</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/1/full.webp?v=e43e4cf25552</image>
       </images>
     </car>
     <car>

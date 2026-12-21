@@ -344,6 +344,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/21/full.webp?v=a5ac07165a44</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/22/full.webp?v=4a34394c49de</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/23/full.webp?v=2e311fdb16cf</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/24/full.webp?v=34bd45ee831a</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/25/full.webp?v=24db4fbed949</image>
       </images>
     </car>
     <car>
@@ -353,11 +355,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJAXT2031768</vin>
-      <price>7840000</price>
+      <price>7690000</price>
       <sale_price>7690000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>150000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -432,6 +434,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/15/full.webp?v=71edf4403705</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/16/full.webp?v=79d132f66e7f</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/17/full.webp?v=3ea27b4a0840</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/18/full.webp?v=5c03c2cce99a</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/19/full.webp?v=808f1c4ba4c0</image>
       </images>
     </car>
     <car>

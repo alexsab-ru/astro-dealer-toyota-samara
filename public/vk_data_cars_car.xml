@@ -348,6 +348,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/25/full.webp?v=24db4fbed949</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/26/full.webp?v=166a566ebd80</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/27/full.webp?v=a57021e1eea0</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/28/full.webp?v=54a15357dcdf</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/29/full.webp?v=818613089a3d</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/31/full.webp?v=b762e42bc615</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/32/full.webp?v=9a0a7db6d342</image>
       </images>
@@ -443,6 +445,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/20/full.webp?v=834daef1b7a4</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/21/full.webp?v=17bba4e1211b</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/22/full.webp?v=d66804c61863</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/23/full.webp?v=33cfcb6b3f0a</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/24/full.webp?v=18b64b020033</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/25/full.webp?v=b3ede7a5f63e</image>
       </images>
     </car>
@@ -491,50 +495,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LFMJBFBF4T3016138</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>LFMJBFBF4T3016138</vin>
-      <price>4449000</price>
-      <sale_price>4049000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/0/full.webp?v=2ad6811eeeb5</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/1/full.webp?v=f55b163be6cc</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/2/full.webp?v=6ec1662c58fc</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/3/full.webp?v=cfbe44733f13</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/4/full.webp?v=f5cda3587ff2</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/5/full.webp?v=67adced3a6f5</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/6/full.webp?v=0b2ab7251072</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/7/full.webp?v=6a67f92472ad</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/8/full.webp?v=29582da4e0fd</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/9/full.webp?v=948fc94549b2</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/10/full.webp?v=470cec25df9d</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/11/full.webp?v=61aab1cd7701</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/12/full.webp?v=b837dbb0d327</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/13/full.webp?v=4b290931f734</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/14/full.webp?v=0ba902a0e3ce</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/15/full.webp?v=9c614611b1ec</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/16/full.webp?v=ee39b475f51f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/17/full.webp?v=83e9e934fecc</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/18/full.webp?v=b569502e1138</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/19/full.webp?v=005931fdad2f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/20/full.webp?v=dbbc3b904ba3</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/21/full.webp?v=7d397c3aaf30</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/22/full.webp?v=5e296192dc22</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/23/full.webp?v=d44467c110fe</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016138/24/full.webp?v=d2a06f49a1e3</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LFMJBFBF4T3016186</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -576,48 +536,6 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016186/22/full.webp?v=5e296192dc22</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016186/23/full.webp?v=d44467c110fe</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF4T3016186/24/full.webp?v=d2a06f49a1e3</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LFMJBFBF7T3016683</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>LFMJBFBF7T3016683</vin>
-      <price>4449000</price>
-      <sale_price>4049000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/0/full.webp?v=4856f2bcb201</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/1/full.webp?v=fe94aee4f988</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/2/full.webp?v=34029ffafdb8</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/3/full.webp?v=ac039f8b313b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/4/full.webp?v=ca5ff27aeb60</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/5/full.webp?v=0d92c0d37b2a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/6/full.webp?v=ed01ceea6c3f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/7/full.webp?v=6534a206caf1</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/8/full.webp?v=17269813fe9b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/9/full.webp?v=1a1d06d61e51</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/10/full.webp?v=2a8f1741396a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/11/full.webp?v=92e1674b764a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/12/full.webp?v=55381b2a61b8</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/13/full.webp?v=ef733346744c</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/14/full.webp?v=387edd105b9f</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/15/full.webp?v=ff32a249102a</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/16/full.webp?v=03141bdb1027</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/17/full.webp?v=13276eb1c380</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/18/full.webp?v=8b41b4ff2602</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/19/full.webp?v=5935b1b078ee</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/20/full.webp?v=7944625bc566</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/21/full.webp?v=80aa13b7a95b</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF7T3016683/22/full.webp?v=e0a9183c0904</image>
       </images>
     </car>
     <car>

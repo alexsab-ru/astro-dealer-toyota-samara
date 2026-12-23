@@ -50,8 +50,8 @@
       <folder_id>RX, V</folder_id>
       <year>2025</year>
       <vin>JTJCHBJA302022536</vin>
-      <price>12670000</price>
-      <sale_price>12470000</sale_price>
+      <price>12190000</price>
+      <sale_price>11990000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>200000</max_benefit>
@@ -205,10 +205,10 @@
       <year>2026</year>
       <vin>JTJCPMJA4T2024380</vin>
       <price>7690000</price>
-      <sale_price>7690000</sale_price>
+      <sale_price>7590000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
+      <max_benefit>100000</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -354,6 +354,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/31/full.webp?v=b762e42bc615</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/32/full.webp?v=9a0a7db6d342</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/33/full.webp?v=3a3cb1df1f30</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/34/full.webp?v=7ccc05d15b45</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA8T2033566/35/full.webp?v=27034821c9e9</image>
       </images>
     </car>
     <car>
@@ -364,10 +366,10 @@
       <year>2026</year>
       <vin>JTJCPMJAXT2031768</vin>
       <price>7690000</price>
-      <sale_price>7690000</sale_price>
+      <sale_price>7590000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
+      <max_benefit>100000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -452,6 +454,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/25/full.webp?v=b3ede7a5f63e</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/26/full.webp?v=aa238906e7d2</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/27/full.webp?v=38224c7c9e8b</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/28/full.webp?v=ed0b2ad5db56</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/29/full.webp?v=5a64962e58e7</image>
       </images>
     </car>
     <car>

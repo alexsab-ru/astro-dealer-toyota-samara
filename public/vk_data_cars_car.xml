@@ -256,11 +256,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA5T2026400</vin>
-      <price>7840000</price>
+      <price>7690000</price>
       <sale_price>7690000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>150000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -310,11 +310,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA8T2033566</vin>
-      <price>7840000</price>
+      <price>7690000</price>
       <sale_price>7690000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>150000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -416,11 +416,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJAXT2033195</vin>
-      <price>7840000</price>
+      <price>7690000</price>
       <sale_price>7690000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>150000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -458,6 +458,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/29/full.webp?v=5a64962e58e7</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/30/full.webp?v=0df3da5dd18d</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/31/full.webp?v=545c74ebcacb</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/32/full.webp?v=bda5bbbaf8a4</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/33/full.webp?v=61672e0cb714</image>
       </images>
     </car>
     <car>

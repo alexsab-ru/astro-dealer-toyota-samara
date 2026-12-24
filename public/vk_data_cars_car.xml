@@ -460,6 +460,8 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/31/full.webp?v=545c74ebcacb</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/32/full.webp?v=bda5bbbaf8a4</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/33/full.webp?v=61672e0cb714</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/34/full.webp?v=f5a4c7a52a53</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJAXT2033195/35/full.webp?v=86ce5501c6d8</image>
       </images>
     </car>
     <car>
@@ -469,8 +471,8 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF1T3016193</vin>
-      <price>4499000</price>
-      <sale_price>4099000</sale_price>
+      <price>4599000</price>
+      <sale_price>4199000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>400000</max_benefit>

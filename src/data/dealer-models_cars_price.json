@@ -8,13 +8,13 @@
   {
     "brand": "Toyota",
     "model": "Highlander",
-    "price": 5399000,
-    "benefit": 400000
+    "price": 6000000,
+    "benefit": 0
   },
   {
     "brand": "Toyota",
     "model": "RAV4",
-    "price": 4049000,
+    "price": 4199000,
     "benefit": 400000
   }
 ]

@@ -20,6 +20,8 @@
       <images>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA222222777/0/full.webp?v=81a0a0e510fb</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA222222777/1/full.webp?v=fd8014c4ba7d</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA222222777/2/full.webp?v=24a3de1909b3</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCH8JA222222777/3/full.webp?v=68b05fc3237b</image>
       </images>
     </car>
     <car>
@@ -141,10 +143,10 @@
       <year>2026</year>
       <vin>JTJCPMJA2T2023227</vin>
       <price>7899000</price>
-      <sale_price>7499000</sale_price>
+      <sale_price>7399000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>500000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -195,6 +197,8 @@
       <images>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA2T2029397/0/full.webp?v=68d357407c1d</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA2T2029397/1/full.webp?v=3b14e8b933ad</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA2T2029397/2/full.webp?v=2511f98bdab1</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA2T2029397/3/full.webp?v=e19fcfb0aa6a</image>
       </images>
     </car>
     <car>
@@ -322,6 +326,8 @@
       <images>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA7T2033087/0/full.webp?v=0e9c2bc6cc16</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA7T2033087/1/full.webp?v=74d9e62472d6</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA7T2033087/2/full.webp?v=cdff354d3410</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTJCPMJA7T2033087/3/full.webp?v=2afdfd17f60b</image>
       </images>
     </car>
     <car>
@@ -376,27 +382,6 @@
       </images>
     </car>
     <car>
-      <unique_id>JTM543AVX0D015085</unique_id>
-      <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>JTM543AVX0D015085</vin>
-      <price>6299000</price>
-      <sale_price>5899000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D015085/0/full.webp?v=f5ed6e2eeaaf</image>
-        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/JTM543AVX0D015085/1/full.webp?v=2a89571fe7d8</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LFMJBFBF1T3016193</unique_id>
       <url>https://toyota-samara.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -438,6 +423,27 @@
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF1T3016193/22/full.webp?v=5e296192dc22</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF1T3016193/23/full.webp?v=d44467c110fe</image>
         <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LFMJBFBF1T3016193/24/full.webp?v=d2a06f49a1e3</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LVGEU76A1TG066858</unique_id>
+      <url>https://toyota-samara.alexsab.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-midnight-black-metallic-2026/</url>
+      <mark_id>Toyota</mark_id>
+      <folder_id>Highlander, IV (XU70)</folder_id>
+      <year>2026</year>
+      <vin>LVGEU76A1TG066858</vin>
+      <price>5899000</price>
+      <sale_price>5499000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>400000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A1TG066858/0/full.webp?v=f3c6a772e356</image>
+        <image>https://img.upspace.ru/cars/toyota-samara.alexsab.ru/new/LVGEU76A1TG066858/1/full.webp?v=fc4caa4d522b</image>
       </images>
     </car>
   </cars>
